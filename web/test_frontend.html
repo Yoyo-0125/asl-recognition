@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端测试 - ASL手语识别</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #4CAF50;
+            color: white;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+            white-space: pre-wrap;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 ASL手语识别前端测试</h1>
+    
+    <div class="test-section">
+        <h2>1. 测试服务器连接</h2>
+        <button onclick="testConnection()">测试连接</button>
+        <div id="connectionResult" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>2. 测试预测API</h2>
+        <button onclick="testPredict()">发送测试数据</button>
+        <div id="predictResult" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>3. 测试获取标签</h2>
+        <button onclick="testLabels()">获取标签列表</button>
+        <div id="labelsResult" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>4. 控制台日志</h2>
+        <p>打开浏览器开发者工具 (F12) 查看详细日志</p>
+        <button onclick="console.clear()">清空控制台</button>
+    </div>
+
+    <script>
+        async function testConnection() {
+            const resultDiv = document.getElementById('connectionResult');
+            resultDiv.textContent = '正在测试连接...';
+            resultDiv.className = 'result';
+            
+            try {
+                const response = await fetch('/api/health');
+                const data = await response.json();
+                
+                resultDiv.className = 'result success';
+                resultDiv.textContent = `✅ 连接成功!\n${JSON.stringify(data, null, 2)}`;
+                console.log('健康检查结果:', data);
+            } catch (error) {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `❌ 连接失败: ${error.message}`;
+                console.error('连接错误:', error);
+            }
+        }
+        
+        async function testPredict() {
+            const resultDiv = document.getElementById('predictResult');
+            resultDiv.textContent = '正在发送预测请求...';
+            resultDiv.className = 'result';
+            
+            // 生成模拟的关键点数据
+            const keypoints = Array.from({length: 21}, () => [
+                Math.random(),
+                Math.random(),
+                Math.random() * 0.1 - 0.05
+            ]);
+            
+            console.log('发送关键点数据:', keypoints);
+            
+            try {
+                const response = await fetch('/api/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ keypoints: keypoints })
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    resultDiv.className = 'result success';
+                    resultDiv.textContent = `✅ 预测成功!\n识别结果: ${data.prediction}\n置信度: ${(data.confidence * 100).toFixed(2)}%`;
+                    console.log('预测结果:', data);
+                } else {
+                    resultDiv.className = 'result error';
+                    resultDiv.textContent = `❌ 预测失败: ${data.detail}`;
+                    console.error('预测错误:', data);
+                }
+            } catch (error) {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `❌ 请求失败: ${error.message}`;
+                console.error('请求错误:', error);
+            }
+        }
+        
+        async function testLabels() {
+            const resultDiv = document.getElementById('labelsResult');
+            resultDiv.textContent = '正在获取标签...';
+            resultDiv.className = 'result';
+            
+            try {
+                const response = await fetch('/api/labels');
+                const data = await response.json();
+                
+                resultDiv.className = 'result success';
+                resultDiv.textContent = `✅ 获取成功!\n支持的标签 (${data.count}个):\n${data.labels.join(', ')}`;
+                console.log('标签列表:', data);
+            } catch (error) {
+                resultDiv.className = 'result error';
+                resultDiv.textContent = `❌ 获取失败: ${error.message}`;
+                console.error('获取错误:', error);
+            }
+        }
+        
+        // 页面加载时自动测试连接
+        window.onload = function() {
+            console.log('页面加载完成，开始测试...');
+            testConnection();
+        };
+    </script>
+</body>
+</html>
