@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="0">
+        <title>手语翻译项目网站</title>
+        <link rel="stylesheet" href="style2.css">
+        <link rel="icon" type="image/png" href="Logo2.png">
+        
+    </head>
+    <body>
+        <header class="AA">
+            <h1>🖖手语AI翻译成果展示🫱</h1>
+            <p><a href="index.html">回到主页</a><p>
+        </header>
+        <main>
+            <section class="CCC">
+                <h1>🖖成果使用🫱</h1>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;以下是我们的成果使用</h3>
+            </section>
+            <!--请求使用摄像头-->
+            <section class="AAA">
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;为了正常使用手语翻译功能，您需要授权我们访问您的摄像头。请在浏览器中点击“允许”按钮。</h3>
+            </section>
+            <section class="AAA">
+                <video id="camera" width="640" height="480" autoplay playsinline style="border:2px solid #000;"></video>
+            </section>
+            <script>
+                const video = document.getElementById('camera');
+                
+                // 启动摄像头
+                navigator.mediaDevices.getUserMedia({ video: true })
+                    .then(stream => {
+                        console.log('Camera access granted');
+                        video.srcObject = stream;
+                    })
+                    .catch(err => {
+                        console.error('Error accessing camera: ', err);
+                        alert('无法访问摄像头: ' + err.message);
+                    });
+                    
+                alert('请允许访问摄像头以正常使用手语翻译功能。');
+            </script>
+        </main>
+        <footer class="AAAA">
+            <p>由北京八中的研学小组制作<br></p>
+            <p><a href="index_group.html">指导教师：冯靓婕 王聿泽</a></p>
+        </footer>
+    </body>
+</html>

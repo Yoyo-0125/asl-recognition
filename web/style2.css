@@ -1,0 +1,341 @@
+* {
+    padding: 0;
+    margin: 0px;
+}
+/*AA样式中的h1当鼠标悬浮在上的时候逐渐变大，移开以后逐渐回到原来的大小*/
+.page-wrapper {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header.BB{
+    height: 300px;
+    width: 100%;
+    background-color:crimson;
+}
+header.BB h1 {
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 10%;
+    top: 70px;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    
+    animation: slideIn 0.7s ease-out forwards;
+}
+
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+header.BB a{
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    display: inline-block;
+}
+header.BB a:hover{
+    transform: scale(1.2);
+}
+header.BB li{
+    display: inline;
+    margin-right: 4vw;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+header.BB ul{
+    font-size: 25px;
+    position: relative;
+    left: 15%;
+    top: 150px;
+
+    animation: slideIn2 0.7s ease-out forwards;
+}
+@keyframes slideIn2 {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+header.AA{
+    height: 100px;
+    width: 100%;
+    background-color: coral;
+    position: relative;
+}
+header.AA h1{
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 3%;
+    top: 20%;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA p{
+    color: #FFFFFF;
+    font-size: 20px;
+    position: absolute;
+    left: 600px;
+    top: 35%;
+    transform: translateY(-50%);
+    margin: 0;  
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA a{
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    display: inline-block;
+}
+header.AA a:hover{
+    transform: scale(1.2);
+}
+
+header.AA2{
+    height: 100px;
+    width: 100%;
+    background-color: coral;
+    position: relative;
+}
+header.AA2 h1{
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 3%;
+    top: 20%;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA2 p{
+    color: #FFFFFF;
+    font-size: 20px;
+    position: absolute;
+    left: 800px;
+    top: 35%;
+    transform: translateY(-50%);
+    margin: 0;  
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA2 a{
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    display: inline-block;
+}
+header.AA2 a:hover{
+    transform: scale(1.2);
+}
+/* 基础section样式：调整过渡和初始transform */
+section {
+    /* 添加完整的过渡效果 */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    transform-origin: center center; /* 以中心为原点缩放 */
+    /* 初始transform继承动画的最终状态，避免冲突 */
+    transform: translateY(0);
+    position: relative;
+    z-index: 1;
+}
+
+section.AAA {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+    text-align: center;
+    max-width: 1200px;
+    transition: all 0.3s ease;
+}
+
+section.AAA video {
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+    margin: 0 auto;
+}
+
+#camera {
+    border-radius: 12px;
+    overflow: hidden;
+    display: block;
+    margin: 0 auto;
+}
+section.AAA h3{
+    font-size: 18px;
+}
+
+section.BBB{
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 0px 20px 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+
+    width: calc(50% - 40px);
+    float: left;
+    box-sizing: border-box;
+    height: auto;
+}
+section.BBB h1{
+    text-align: center;
+}
+section.BBB ul{
+    font-size: 18px;
+}
+section.BBB li {
+    font-weight: 700;
+}
+section.BBB p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+section.BBB.center-single {
+    float: none;
+    margin: 0 auto 40px;
+    width: 50%;
+}
+
+/* 关键修改：动画仅控制opacity，位移通过初始transform + 动画过渡 */
+@keyframes slideIn3 {
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(1); /* 初始同时设置位移和缩放 */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1); /* 结束后还原到位移0+缩放1 */
+    }
+}
+
+section.CCC {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+    
+    height: 80px;
+    width: 75%;
+    margin: 40px auto;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section.CCC h1{
+    text-align: center;
+    margin: 0;
+}
+
+section.DDD{
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 0 auto 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+
+    width: 80%;
+    max-width: 800px;
+    box-sizing: border-box;
+    height: auto;
+    
+    clear: both;
+    display: block;
+}
+section.DDD h1{
+    text-align: center;
+}
+section.DDD ul {
+    font-size: 18px;
+    display: block; /* 改回block以保持列表标记 */
+    width: fit-content;
+    margin: 0 auto; /* 通过margin实现居中 */
+    padding-left: 1.5em; /* 为列表标记留出空间 */
+    list-style-type: disc;
+    list-style-position: outside;
+    text-align: left;
+}
+section.DDD li {
+    font-weight: 700;
+    text-align: left;
+    /* 不需要特殊设置，使用默认list-item */
+}
+section.DDD p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* 关键修改：hover时同时保留位移（0）+ 缩放 */
+section:hover {
+    /* 确保hover效果优先级高于动画，使用较小的缩放比例 */
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 15px rgba(255, 230, 0, 0.702);
+    z-index: 10;
+}
+
+footer.AAAA{
+    height: 200px;
+    width: 100%;
+    background-color:rgb(120, 120, 120);
+    clear: both;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer.AAAA p{
+    font-size: 30px;
+    margin: 100px; 
+    color: white; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: slideIn 0.7s ease-out forwards;
+}
+footer.AAAA a{
+    text-decoration: none;
+    color: white;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+    display: inline-block;
+}
+footer.AAAA a:hover{
+    transform: scale(1.2);
+}
