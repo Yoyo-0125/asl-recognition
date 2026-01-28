@@ -13,19 +13,31 @@
     </head>
     <body>
         <header class="AA">
-            <h1>🖖手语AI翻译成果展示🫱</h1>
+            <h1>🖖手语AI翻译成果展示🤟</h1>
             <p><a href="index.html">回到主页</a><p>
         </header>
         <main>
             <section class="CCC">
-                <h1>🖖视频展示🫱</h1>
+                <h1>🖖视频展示🤟</h1>
                 <h3>&nbsp;&nbsp;&nbsp;&nbsp;以下是我们的视频展示</h3>
             </section>
             <section class="AAA">
                 <div style="display: flex; align-items: center; justify-content: center; gap: 30px;">
-                    <img src="meow.png" alt="Cat" style="width: 400px; height: auto;">
+                    <img src="meow.png" alt="Cat" style="width: 400px; height: auto; cursor: pointer;" id="catImage">
+                    <audio id="meowSound" src="Meow1.mp3"></audio>
+                    <script>
+                        document.getElementById('catImage').addEventListener('click', function() {
+                            document.getElementById('meowSound').play();
+                        });
+                    </script>
                     <video src="demonstration.mp4" controls width="auto" height="640"></video>
-                    <img src="meow.png" alt="Cat" style="width: 400px; height: auto; transform: scaleX(-1);">
+                    <img src="meow.png" alt="Cat" style="width: 400px; height: auto; cursor: pointer;transform: scaleX(-1);" id="catImage2">
+                    <audio id="meowSound2" src="Meow1.mp3"></audio>
+                    <script>
+                        document.getElementById('catImage2').addEventListener('click', function() {
+                            document.getElementById('meowSound2').play();
+                        });
+                    </script>
                 </div>
             </section>
         </main>

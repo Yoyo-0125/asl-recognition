@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>何意味</title>
+    <style>
+        a {
+            color: black;          /* 默认黑色 */
+            text-decoration: none; /* 默认无下划线 */
+        }
+        
+        a:hover {
+            text-decoration: underline; /* 悬停时显示下划线 */
+        }
+    </style>
+</head>
+<body>
+    <!-- 注意：这里已经移除了全局的 <audio> 元素 -->
+    <h1>恭喜你找到了何意味,点击最后一个何意味以跳转至主页</h1>
+    <h3 id="target"></h3>
+
+    <script>
+        // 1. 获取目标h3元素
+        const targetElement = document.getElementById('target');
+        
+        // 2. 创建要重复的文本
+        const textToRepeat = '何意味';
+        
+        // 3. 使用字符串的repeat方法重复1000次
+        targetElement.textContent = textToRepeat.repeat(1000);
+    </script>
+    <a href="index.html"><h3>何意味</h3></a>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1000个喵喵图片 (可同时播放声音)</title>
+    <style>
+        body {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+        }
+        .cat-container {
+            text-align: center;
+        }
+        .cat-image {
+            width: 100px;
+            height: auto;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: transform 0.2s;
+            transform: rotate(var(--random-rotate, 0deg));
+        }
+        .cat-image:hover {
+            transform: scale(1.05);
+        }
+        .cat-number {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+        a {
+            color: black;          /* 默认黑色 */
+            text-decoration: none; /* 默认无下划线 */
+        }
+        
+        a:hover {
+            text-decoration: underline; /* 悬停时显示下划线 */
+        }
+    </style>
+    <link rel="icon" type="image/png" href="meow.png">
+</head>
+<body>
+    <!-- 注意：这里已经移除了全局的 <audio> 元素 -->
+    <h1>点击第1000只猫可以跳转主页₍ᐢ.ˬ.<a href="index_nnnim.html">⑅</a>ᐢ₎ </h1>
+    <script>
+        const specialCatIndex = 777;
+        // 创建1000个图片
+        const container = document.body;
+        // 注意：这里也移除了获取全局 audio 元素的代码
+        
+        for (let i = 1; i <= 1000; i++) {
+            // 创建图片容器
+            const catContainer = document.createElement('div');
+            catContainer.className = 'cat-container';
+            
+            // 创建图片
+            const img = document.createElement('img');
+            // 请确保 meow.png 图片文件与 HTML 文件在同一目录，或路径正确
+            img.src = 'meow.png';
+            img.alt = `喵喵 ${i}`;
+            img.className = 'cat-image';
+            img.dataset.index = i; // 存储索引
+            
+            // 创建编号标签
+            const number = document.createElement('div');
+            number.className = 'cat-number';
+            number.textContent = `喵喵 #${i}`;
+            
+            // 修改后的点击事件 - 内联创建 Audio 对象
+            // 修改后的点击事件 - 内联创建 Audio 对象，并检查是否为第1000只
+            img.addEventListener('click', function() {
+                const currentIndex = this.dataset.index;
+                
+                // 判断是否为第1000只猫（跳转主页）
+                if (currentIndex === "1000") {
+                    window.location.href = 'index.html';
+                    return;
+                }
+                
+                // 新增：判断是否为第 n 只猫（触发放大缩小动画）
+            
+                // 普通猫：正常播放声音（原有逻辑）
+                const clickAudio = new Audio('Meow1.mp3');
+                clickAudio.play();
+                
+                this.style.boxShadow = '0 0 15px #ff6b6b';
+                setTimeout(() => {
+                    this.style.boxShadow = '';
+                }, 300);
+                
+                console.log(`你点击了第 ${currentIndex} 只猫猫！`);
+            });
+            
+            // 组装元素
+            catContainer.appendChild(img);
+            catContainer.appendChild(number);
+            container.appendChild(catContainer);
+            
+            document.querySelectorAll('.cat-image').forEach(img => {
+                // 生成 -15 到 +15 度之间的随机角度
+                const randomDegree = (Math.random() * 30) - 15;
+                img.style.setProperty('--random-rotate', `${randomDegree}deg`);
+            });
+        }
+        
+    </script>
+</body>
+</html>

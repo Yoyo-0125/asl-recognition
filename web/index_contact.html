@@ -10,23 +10,55 @@
         <title>手语翻译项目网站</title>
         <link rel="stylesheet" href="style2.css">
         <link rel="icon" type="image/png" href="Logo2.png">
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            body {
+                min-height: 100vh; /* 关键1：body最小高度为整个视窗 */
+                display: flex; /* 关键2：使用弹性布局 */
+                flex-direction: column;
+            }
+
+            /* 主要内容容器，用 flex-grow 填充空间 */
+            .container {
+                flex: 1 0 auto; /* 关键3：允许增长，防止收缩，基准自动 */
+                /* 仅用于演示的样式 */
+            }
+            
+            /* 要固定在底部的section */
+            .AAAA.bottom-section {
+                color: #eee;
+                text-align: center;
+                padding: 30px;
+                /* flex-shrink: 0; 可防止页脚收缩（如果body设置不当）*/
+            }
+            header.AA p{
+                left: 400px;
+            }
+        </style>
     </head>
     <body>
-        <header class="AA">
-            <h1>🖖联系我们🫱</h1>
-            <p><a href="index.html">回到主页</a><p>
-        </header>
-        <main>
-            <section class="CCC">
-                <h1>🖖联系我们🫱</h1>
-                <h3>&nbsp;&nbsp;&nbsp;&nbsp;以下是我们的联系信息</h3>
-            </section>
-            <section class="AAA">
-                <h3>&nbsp;&nbsp;&nbsp;&nbsp;邮箱：w123msite@163.com</h3>
-                <h3>&nbsp;&nbsp;&nbsp;&nbsp;手机号：13911352034</h3>
-            </section>
-        </main>
-        <footer class="AAAA">
+        <div class="container">
+            <header class="AA">
+                <h1>🖖联系我们🤟</h1>
+                <p><a href="index.html">回到主页</a><p>
+            </header>
+            <main>
+                <section class="CCC">
+                    <h1>🖖联系我们🤟</h1>
+                    <h3>&nbsp;&nbsp;&nbsp;&nbsp;以下是我们的联系信息</h3>
+                </section>
+                <section class="AAA">
+                    <h3>&nbsp;&nbsp;&nbsp;&nbsp;邮箱：w123msite@163.com</h3>
+                    <h3>&nbsp;&nbsp;&nbsp;&nbsp;手机号：13911352034</h3>
+                </section>
+            </main>
+        </div>
+        <footer class="AAAA bottom-section">
             <p>由北京八中的研学小组制作<br></p>
             <p><a href="index_group.html">指导教师：冯靓婕 王聿泽</a></p>
         </footer>

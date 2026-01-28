@@ -1,6 +1,7 @@
 * {
     padding: 0;
     margin: 0px;
+    font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
 }
 /*AA样式中的h1当鼠标悬浮在上的时候逐渐变大，移开以后逐渐回到原来的大小*/
 .page-wrapper {
@@ -13,7 +14,7 @@
 header.BB{
     height: 300px;
     width: 100%;
-    background-color:crimson;
+    background-color:coral;
 }
 header.BB h1 {
     color: #FFFFFF;

@@ -1,0 +1,11 @@
+:8443 {
+    # 1. 自动处理 SSL (如果你有证书文件，可以像下面这样指定)
+    tls server.crt server.key
+
+    # 2. 如果请求是以 /api 开头的，就转发给 FastAPI
+    reverse_proxy /api/* localhost:8000
+
+    # 3. 其他请求，直接返回当前的静态网页文件
+    file_server browse
+    root * .
+}

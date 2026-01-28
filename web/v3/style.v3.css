@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0px;
+}
+.page-wrapper {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header.BB{
+    height: 300px;
+    width: 100%;
+    background-color:coral;
+}
+header.BB h1 {
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 10%;
+    top: 70px;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    
+    animation: slideIn 0.7s ease-out forwards;
+}
+
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+header.BB a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+header.BB a:hover{
+    text-decoration: underline;
+}
+header.BB li{
+    display: inline;
+    margin-right: 4vw;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+header.BB ul{
+    font-size: 25px;
+    position: relative;
+    left: 15%;
+    top: 150px;
+
+    animation: slideIn2 0.7s ease-out forwards;
+}
+@keyframes slideIn2 {
+    0% {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+header.AA{
+    height: 100px;
+    width: 100%;
+    background-color: coral;
+    position: relative;
+}
+header.AA h1{
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 3%;
+    top: 20%;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA p{
+    color: #FFFFFF;
+    font-size: 20px;
+    position: absolute;
+    left: 600px;
+    top: 35%;
+    transform: translateY(-50%);
+    margin: 0;  
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+header.AA a:hover{
+    text-decoration: underline;
+}
+
+header.AA2{
+    height: 100px;
+    width: 100%;
+    background-color: coral;
+    position: relative;
+}
+header.AA2 h1{
+    color: #FFFFFF;
+    font-size: 40px;
+    position: relative;
+    left: 3%;
+    top: 20%;
+    white-space: nowrap;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA2 p{
+    color: #FFFFFF;
+    font-size: 20px;
+    position: absolute;
+    left: 800px;
+    top: 35%;
+    transform: translateY(-50%);
+    margin: 0;  
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+
+    animation: slideIn 0.7s ease-out forwards;
+}
+header.AA2 a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+header.AA2 a:hover{
+    text-decoration: underline;
+}
+
+section.AAA {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+}
+
+section.AAA h1{
+    text-align: center;
+}
+section.AAA h3{
+    font-size: 18px;
+}
+
+section.BBB{
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 0px 20px 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+
+    width: calc(50% - 40px);
+    float: left;
+    box-sizing: border-box;
+    height: auto;
+}
+section.BBB h1{
+    text-align: center;
+}
+section.BBB ul{
+    font-size: 18px;
+}
+section.BBB li {
+    font-weight: 700;
+}
+section.BBB p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+section.BBB.center-single {
+    float: none;
+    margin: 0 auto 40px;
+    width: 50%;
+}
+
+@keyframes slideIn3 {
+    0% {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section.CCC {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+    
+    height: 80px;
+    width: 75%;
+    margin: 40px auto;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section.CCC h1{
+    text-align: center;
+    margin: 0;
+}
+
+section.DDD{
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 40px;
+    padding: 40px;
+    margin: 0 auto 40px;
+    position: relative;
+    overflow: hidden;
+    animation: slideIn3 0.7s ease-out forwards;
+
+    width: 80%;
+    max-width: 800px;
+    box-sizing: border-box;
+    height: auto;
+    
+    clear: both;
+    display: block;
+}
+section.DDD h1{
+    text-align: center;
+}
+section.DDD ul {
+    font-size: 18px;
+    display: block; /* 改回block以保持列表标记 */
+    width: fit-content;
+    margin: 0 auto; /* 通过margin实现居中 */
+    padding-left: 1.5em; /* 为列表标记留出空间 */
+    list-style-type: disc;
+    list-style-position: outside;
+    text-align: left;
+}
+section.DDD li {
+    font-weight: 700;
+    text-align: left;
+    /* 不需要特殊设置，使用默认list-item */
+}
+section.DDD p{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+footer.AAAA{
+    height: 110px;
+    width: 100%;
+    background-color:dimgrey;
+    clear: both;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer.AAAA p{
+    font-size: 30px;
+    margin: 100px; 
+    color: white; 
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: slideIn 0.7s ease-out forwards;
+}
+footer.AAAA a{
+    text-decoration: none;
+    color: white;
+}
+footer.AAAA a:hover{
+    text-decoration: underline;
+}

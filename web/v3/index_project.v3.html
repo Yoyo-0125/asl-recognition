@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+        <meta http-equiv="Pragma" content="no-cache">
+        <meta http-equiv="Expires" content="0">
+        <title>手语翻译项目网站</title>
+        <link rel="stylesheet" href="style.v3.css">
+        <link rel="icon" type="image/png" href="Logo.v3.png">
+    </head>
+    <body>
+        <header class="AA">
+            <h1>🖖手语AI翻译项目介绍🫱</h1>
+            <p><a href="index.html">回到主页</a><p>
+        </header>
+        <main>
+            <section class="AAA">
+                <h1>🖖选题背景🫱</h1>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;近几年来，人工智能技术高速发展，得益于半导体、GPU的突破，人工智能能够合理高效的展开应用，投入到实际生活，冒出了很多新质生产力的软件，可以说是新一轮的科技革命。</h3>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;本组注意到，听力残疾人士在日常生活中仍有许多困难与不便之处，其中以“无法沟通”为代表的语言问题最为突出。</h3>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;因此，本组的选题即为将人工智能技术与手语翻译相结合，用AI手语翻译解决听力残疾人士的沟通问题</h3>
+            </section>
+            <section class="DDD">
+                <h1>🖖研究过程🫱</h1>
+                <ul>
+                    <li>确定需求：通过问卷调查老师与同学们的意见</li>
+                    <li>确定制作方法：根据目标分析数据找出最优解</li>
+                    <li>进行程序编写：利用机器学习寻找有效数据</li>
+                    <li>撰写最终成果：撰写论文并发表分享</li>
+                </ul>
+            </section>
+            <section class="CCC">
+                <h1>🖖算法原理🫱</h1>
+            </section>
+            <section class="BBB">
+                <h1>🖖Mediapipe模型🫱</h1>
+                <p>MediaPipe 由 Google 于 2019 年正式开源，目标是降低多模态AI 应用的开发门槛。它不是通用深度学习框架（如 PyTorch），其核心优势在于：极低资源占用（连树莓派都能跑）、毫秒级延迟、原生支持移动端 GPU</p>
+                <p>项目中的用途：特征提取、关节标记</p>
+            </section>
+            <section class="BBB">
+                <h1>🖖MLP模型🫱</h1>
+                <p>MLP 是人工神经网络（ANN）的典型代表，也称前馈神经网络。它源于单层感知器，但突破了“仅能解决线性可分问题”的局限——通过增加隐藏层和非线性激活函数，可拟合任意复杂函数。其名称中的“多层”即指至少包含一个隐藏层</p>
+                <p>项目中的用途：深度学习</p>
+            </section>
+            <section class="CCC">
+                <h1>🖖问题与解决方法🫱</h1>
+            </section>
+            <section class="BBB">
+                <h1>🖖问题🫱</h1>
+                <ul>
+                    <li>a.对小样本数据的有效学习、泛化能力不足。</li>
+                    <li>b.对相似手势的敏感性。</li>
+                    <li>c.对于一些罕见的手语的特殊符号，模型可能难以准确识别。</li>
+                    <li>d.随着应用场景的复杂化，如多语言、多样化的手写风格等，传统的BP神经网络在一些方面仍有待进一步优化和改进。</li>
+                </ul>
+            </section>
+            <section class="BBB">
+                <h1>🖖解决方法🫱</h1>
+                <ul>
+                    <li>a.寻找国外国内的数据集，做大量测试，归拢出有效样本，投入模型训练。</li>
+                    <li>b.引入多层多次判断机制，识别到相似手势后在进行多次识别，最终根据结果加权求平均，得出准确答案。</li>
+                    <li>c.遇到没有见过的符号就将其标记为“空”，保证整体句意通畅，不受影响。</li>
+                    <li>d.通过大量对特殊风格手势的训练，提升模型的鲁棒性，让其能够尽量准确的识别特种手语。</li>
+                </ul>
+            </section>
+            <section class="AAA">
+                <h1>🖖项目总结🫱</h1>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;亮点：本次的研学实践活动，有效的提升了我们的学习兴趣、了解到了很多领域中的知识开阔了眼界。同时、将理论知识付诸实践让实践与理论相结合。解决了社会的实际问题，锻炼了我们解决问题的能力。</h3>
+                <h3>&nbsp;&nbsp;&nbsp;&nbsp;不足：虽然做出了网站，但是还是有一些地方存在BUG，因为时间原因，只能暂时搁置，待之后修改。同时，这次活动我们能明显体验出实践经验不足。遇到问题不能快速地解决。</h3>
+            </section>
+        </main>
+        <footer class="AAAA">
+            <p>由北京八中的研学小组制作<br></p>
+            <p><a href="index_group.v3.html">指导教师：冯靓婕&nbsp;&nbsp;&nbsp;&nbsp;组长：王淼</a></p>
+        </footer>
+    </body>
+</html>

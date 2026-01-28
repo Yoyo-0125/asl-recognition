@@ -134,11 +134,13 @@ async def root():
 @app.get("/index_use.html")
 async def get_use_page():
     """返回手语识别页面"""
+    print('GET INDEX.HTML')
     return FileResponse("index_use.html")
 
 
 @app.post("/api/predict")
 async def predict(request: PredictRequest):
+    print('!!!!!!!!!!!!!!!!!!!!!')
     """
     接收关键点并返回预测结果
     
@@ -171,6 +173,7 @@ async def predict(request: PredictRequest):
         
         # 预测
         result = asl_predictor.predict(keypoints)
+        print(result)
         return result
     
     except HTTPException:
